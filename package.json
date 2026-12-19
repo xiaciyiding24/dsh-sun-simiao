@@ -1,0 +1,49 @@
+{
+  "name": "dsh-sun-simiao",
+  "version": "0.1.0",
+  "description": "Sun Simiao: integrative medicine assistant — 孙思邈 · 中西医结合医助（DSH 技能插件 / DSH skill plugin）",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "sun-simiao"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.2.0",
+    "@deepseek-ai/dsh-skill": "^0.3.0-rc.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaciyiding24/dsh-sun-simiao.git"
+  },
+  "homepage": "https://github.com/xiaciyiding24/dsh-sun-simiao#readme"
+}
