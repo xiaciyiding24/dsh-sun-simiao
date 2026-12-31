@@ -1,5 +1,8 @@
 # dsh-sun-simiao
 
+**GitHub / GitHub**: [Star this repository / 点 Star](https://github.com/xiaciyiding24/dsh-sun-simiao/stargazers) · [Download release package / 下载插件包](https://github.com/xiaciyiding24/dsh-sun-simiao/releases/download/v0.1.0/dsh-sun-simiao-0.1.0.tgz) · [Release notes / 版本说明](https://github.com/xiaciyiding24/dsh-sun-simiao/releases/tag/v0.1.0)
+
+
 Runs structured TCM inquiry and report reading, delivers disease/pattern/Western-differential analysis with three medication-safety gates, and ships a 17-tool stdio MCP server.
 
 十问歌结构化问诊与报告解读、辨病辨证与西医鉴别分析，含三道用药安全闸与 17 个 stdio MCP 工具。
